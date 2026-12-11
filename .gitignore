@@ -1,0 +1,10 @@
+.build/
+.native-build/
+*.apk
+*.idsig
+*.jks
+*.keystore
+local.properties
+
+/native-assets/
+/native/catatan-belajar.json
